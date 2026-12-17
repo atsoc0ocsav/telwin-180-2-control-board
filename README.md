@@ -1,6 +1,6 @@
-# Telwin Telmig 180/2 control board: reverse-engineered schematic and repair notes
+# Telwin Maxmig 180/2 control board: reverse-engineered schematic and repair notes
 
-A full reverse-engineered schematic, parts list and fault-finding guide for the wire-feed and spot-timer control board of the **Telwin Telmig 180/2** MIG/MAG welder. Telwin does not publish a schematic for this board; the only published drawing is the machine wiring diagram, which shows the board as a black box (block A1, connector X1). Every connection on the board was traced by continuity and photo overlay, and every active part on the motor drive was bench-tested.
+A full reverse-engineered schematic, parts list and fault-finding guide for the wire-feed and spot-timer control board of the **Telwin Maxmig 180/2** MIG/MAG welder. Telwin does not publish a schematic for this board; the only published drawing is the machine wiring diagram, which shows the board as a black box (block A1, connector X1). Every connection on the board was traced by continuity and photo overlay, and every active part on the motor drive was bench-tested.
 
 **Status:** schematic complete (every connection traced). The board came in with a dead wire feed, every part on the motor drive tested good, and the board appeared to work on the bench after reflowing the connector pins and the power-stage joints. The in-machine confirmation is still pending.
 
@@ -22,7 +22,7 @@ A full reverse-engineered schematic, parts list and fault-finding guide for the 
 
 A single-sided board: there is no copper on the component side, and wire links (J1, J2 and others) carry the crossings. Everything runs from two supplies: the 24 V AC control transformer (TC1), reached only through the contactor and gas-valve coils, and the main welding rectifier (G1), which powers the wire-feed motor. The front-panel pots P1 (wire speed) and P2 (spot time) are mounted on the board.
 
-The machine wiring diagram used for the X1 side is Telwin F20076B, found in the Telwin instructions for the Supermig 185/195 (9.0051-2-180900), as posted on the [mig-welding.co.uk forum](https://www.mig-welding.co.uk/forum/attachments/2019-11-05-09_56_25-instructions-for-models_-supermig185-195_9-0051-2-180900-supermig-pdf-webp.199029/). It is Telwin's drawing and is not reproduced here. The same board design is probably used in other Telmig and Supermig models; that has not been verified.
+The machine wiring diagram used for the X1 side is Telwin F20076B, found in the Telwin instructions for the Supermig 185/195 (9.0051-2-180900), as posted on the [mig-welding.co.uk forum](https://www.mig-welding.co.uk/forum/attachments/2019-11-05-09_56_25-instructions-for-models_-supermig185-195_9-0051-2-180900-supermig-pdf-webp.199029/). It is Telwin's drawing and is not reproduced here. The same board design is probably used in other Telwin MIG models, such as the Supermig range; that has not been verified.
 
 ### Photos
 
@@ -83,4 +83,4 @@ This work is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licens
 - **Required:** credit the author, and release adaptations under the same licence.
 - **Not allowed without written permission:** commercial use, such as selling the schematic or a repair guide built on it.
 
-Telwin, Telmig and Supermig are names of their owner, used here only to identify the equipment. This is an independent reverse-engineering effort with no connection to Telwin. Work on welding equipment at your own risk.
+Telwin, Maxmig and Supermig are names of their owner, used here only to identify the equipment. This is an independent reverse-engineering effort with no connection to Telwin. Work on welding equipment at your own risk.
