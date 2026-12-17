@@ -22,7 +22,7 @@ In the machine wiring, G1+ is also tied to the TC1 24 V hot, at the node shared 
 
 ## A. Machine wiring to X1
 
-The X1 pinout is in the [README](../README.md#x1-connector). The motor current path is X1-5 (G1+) → T3 → X1-8 → M2 → S1 → X1-4 → R4 (0.47 Ω sense) → X1-1 (G1−). C4 (47 µF 100 V) sits across X1-5 / X1-1 and decouples the G1 bus at the board.
+The X1 pinout is in the [README](../README.md#x1-connector). The motor current path is X1-5 (G1+) → T3 → X1-8 → M2 → X1-4 → R4 (0.47 Ω sense) → X1-1 (G1−). C4 (47 µF 100 V) sits across X1-5 / X1-1 and decouples the G1 bus at the board. On the Supermig, whose wiring diagram was used, an S1 microswitch sits in series with the motor between M2 − and X1-4; the Maxmig 180/2 does not have it.
 
 ## B. Contactor and gas switch
 
@@ -63,7 +63,7 @@ Consequence for fault-finding: with the motor stopped, MV and FB sit near 0 V, s
 
 - **Chopper.** T3 (BUV46) is a high-side switch: collector on X1-5 (G1+), emitter on X1-8 (motor +).
 - **Drive chain.** UC3842 pin 6 → R22 (10 kΩ) → T5 (2N3440, emitter on pin 5). The T5 collector → R15 (820 Ω) → T2 (2N5416, PNP) base, with R14 (18 kΩ) pulling that base up to X1-5. When T5 conducts it pulls the T2 base down and T2 turns on. The T2 emitter is on X1-5; its collector → R11 (10 Ω) → T1 (2N3440) base. T1 (collector on X1-5, emitter on the T3 base) and T3 form a Darlington emitter follower, with R13 (1 kΩ, T1 base to emitter) and R12 (100 Ω, T3 base to emitter) as the turn-off resistors.
-- **Freewheel.** D1 (PFR854, anode on X1-1, cathode on X1-8) returns the motor current round through S1 and X1-4 when T3 turns off.
+- **Freewheel.** D1 (PFR854, anode on X1-1, cathode on X1-8) returns the motor current round through the motor and X1-4 when T3 turns off.
 - **RCD snubber across T3.** C2 (100 nF 160 V) runs from X1-8 to a node shared by R3 (100 Ω 1/2 W) and the D2 cathode (BA159); R3 and the D2 anode go to X1-5. When T3 turns off, C2 charges through D2 and slows the voltage rise; it discharges through R3 when T3 turns on.
 - **RC snubber across D1.** C1 (100 nF 160 V) in series with R5 (22 Ω 1/2 W), from X1-1 to X1-8.
 - **Current sense.** R4 (0.47 Ω cement) between X1-4 and X1-1, read by pin 3 through the R1/R2 divider.

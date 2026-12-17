@@ -52,10 +52,10 @@ To test only the UC3842 and its drive chain, a DC supply on the D8 cathode again
 ## In-machine check list
 
 1. Refit the board and pull the trigger. A reflow may already have cured an intermittent joint; if the wire feeds, stop.
-2. Power off: check the S1 microswitch for continuity (it sits in the X1-4 return to M2 −), and the X1-4 and X1-8 wires to the motor.
+2. Power off: check the X1-4 and X1-8 wires to the motor for continuity. On a Supermig, also check the S1 microswitch in the X1-4 return to M2 −.
 3. Power on, trigger held, every reading against X1-1: X1-5 (motor supply present), UC3842 pin 7 (a steady 16 to 24 V is expected), X1-8.
 4. Read the result:
-    - **X1-8 close to X1-5:** the board drives the motor. The fault is off the board: S1, the X1-4 wire or the connector.
+    - **X1-8 close to X1-5:** the board drives the motor. The fault is off the board: the motor wiring or the connector (or S1, on a Supermig).
     - **X1-8 low, pin 7 fine:** the drive chain stops the signal. Walk back the T3 base, T1 base, T2 collector, T2 base (well below X1-5 while T5 conducts), T5 collector and pin 6, and find where it stops. Every part there tested good at low voltage, so look for a cracked track or a dry joint at that stage.
     - **Pin 7 below about 10 V or jumping:** SW+ is too low in the machine. Measure SW+ at the T4 collector, then C13 and the TC1 24 V under load.
 

@@ -22,7 +22,7 @@ A full reverse-engineered schematic, parts list and fault-finding guide for the 
 
 A single-sided board: there is no copper on the component side, and wire links (J1, J2 and others) carry the crossings. Everything runs from two supplies: the 24 V AC control transformer (TC1), reached only through the contactor and gas-valve coils, and the main welding rectifier (G1), which powers the wire-feed motor. The front-panel pots P1 (wire speed) and P2 (spot time) are mounted on the board.
 
-The machine wiring diagram used for the X1 side is Telwin F20076B, found in the Telwin instructions for the Supermig 185/195 (9.0051-2-180900), as posted on the [mig-welding.co.uk forum](https://www.mig-welding.co.uk/forum/attachments/2019-11-05-09_56_25-instructions-for-models_-supermig185-195_9-0051-2-180900-supermig-pdf-webp.199029/). It is Telwin's drawing and is not reproduced here. The same board design is probably used in other Telwin MIG models, such as the Supermig range; that has not been verified.
+The machine wiring diagram used for the X1 side is Telwin F20076B, found in the Telwin instructions for the Supermig 185/195 (9.0051-2-180900), as posted on the [mig-welding.co.uk forum](https://www.mig-welding.co.uk/forum/attachments/2019-11-05-09_56_25-instructions-for-models_-supermig185-195_9-0051-2-180900-supermig-pdf-webp.199029/). It is Telwin's drawing and is not reproduced here. The Supermig machine wiring is very close to the Maxmig 180/2's, with small differences: for example, the Supermig has an S1 microswitch in series with the wire-feed motor, which the Maxmig 180/2 does not. The schematic follows the Supermig diagram and marks S1 as Supermig only.
 
 ### Photos
 
@@ -54,7 +54,7 @@ The board takes the torch trigger, switches the main contactor (K1) and the gas 
 | 1 | G1 − (welding rectifier) | motor bus negative and current-sense return |
 | 2 | K1/YV1 coil low side | the board pulls it to 0 V to energise the contactor and gas valve |
 | 3 | TC1 0 V | control supply return; not joined to X1-1 on the board |
-| 4 | S1 microswitch, then M2 − | motor negative return |
+| 4 | M2 − (through the S1 microswitch on the Supermig) | motor negative return |
 | 5 | G1 + (welding rectifier) | motor bus positive (chopper input) |
 | 6 | none | not connected |
 | 7 | torch trigger SB (via X3); its other side is G1+ | start input: the trigger shorts X1-7 to G1+ |
